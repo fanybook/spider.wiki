@@ -1,1 +1,1 @@
-请前往 fanybook.com
+请前往 [fanybook.com](https://fanybook.com/))
